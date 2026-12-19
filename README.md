@@ -1,4 +1,4 @@
-ECHO – Incident Intelligence Workspace
+ECHO – Incident Intelligence Workspace 
 
 An AI-powered platform for structured production incident investigation, intelligent analysis, and reusable investigation context.
 
