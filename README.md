@@ -121,3 +121,10 @@ Access stored investigation reports.
 Search and filter reports by status.
 
 Revisit previous investigations.
+
+<img width="1800" height="424" alt="77" src="https://github.com/user-attachments/assets/8cbc1bcb-7795-499f-b68e-be661767065c" />
+
+
+<img width="1800" height="773" alt="image" src="https://github.com/user-attachments/assets/9633ab2c-53a4-4f55-bc4a-e4c120403626" />
+
+
